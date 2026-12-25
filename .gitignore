@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Miscellaneous
 *.class
 *.log
@@ -52,3 +53,41 @@ ui-debug.log
 
 # iOS related
 **/ios/Runner/GoogleService-Info.plist
+=======
+# ===== Node.js (node_oauth2_mysql) =====
+node_oauth2_mysql/node_modules/
+node_oauth2_mysql/.env
+node_oauth2_mysql/*.log
+node_oauth2_mysql/logs/
+
+# ===== Flutter (flutter_oauth2) =====
+flutter_oauth2/.dart_tool/
+flutter_oauth2/.flutter-plugins
+flutter_oauth2/.flutter-plugins-dependencies
+flutter_oauth2/.packages
+flutter_oauth2/build/
+flutter_oauth2/android/.gradle/
+flutter_oauth2/android/local.properties
+flutter_oauth2/android/key.properties
+flutter_oauth2/ios/Pods/
+flutter_oauth2/ios/.symlinks/
+flutter_oauth2/ios/Flutter/Flutter.framework
+flutter_oauth2/ios/Flutter/Flutter.podspec
+flutter_oauth2/macos/Pods/
+flutter_oauth2/*.g.dart
+
+# ===== IDE / Editor =====
+.idea/
+.vscode/
+*.iml
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== Sensitive files =====
+*.pem
+*.key
+*.p12
+*.jks
+>>>>>>> ed92f88f0fe80f2e062b6b429da1e4086483283f
