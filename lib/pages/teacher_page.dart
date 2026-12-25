@@ -34,7 +34,6 @@ class _TeacherPageState extends State<TeacherPage> {
     'Bachelor',
     'GI1',
     'GI2',
-    'GI3',
   ];
 
   String _selectedSubject = 'Algorithmique';
